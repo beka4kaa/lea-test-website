@@ -1,0 +1,10 @@
+🚀 Starting Lea MCP Gateway...
+📡 Proxying to: http://0.0.0.0:8000
+🌐 Gateway running on: http://127.0.0.1:8080
+🔧 MCP endpoint: /mcp
+💓 Health check: /health
+==================================================
+ * Serving Flask app 'mcp_gateway'
+ * Debug mode: on
+Address already in use
+Port 8080 is in use by another program. Either identify and stop that program, or start the server with a different port.
