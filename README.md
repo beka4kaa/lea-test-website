@@ -39,3 +39,4 @@ pytest
 # Smoke тесты REST API
 pytest tests/test_rest_contract.py -v
 ```# lea-test-website
+# lea-test-website
